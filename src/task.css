@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #a3d38e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./assets/Background.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  flex-wrap: nowrap;            
+  width: 1160px;
+  height: 800px;
+  background: #ffffff;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.left {
+  width: 45%;
+  padding: 33px 51px;
+  background: rgb(8, 75, 62);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 40px;
+  margin-top: 40px;
+  font-weight: bold;
+  color: #509355;
+}
+
+.tagline {
+  color: rgb(249, 226, 186);
+  font-size: 40px;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.right {
+  width: 55%;
+  background: white;
+  padding: 55px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  border-radius: 0;
+}
+
+
+h2 {
+  display: block;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 42px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: black;
+}
+  
+input {
+  width: 100%;
+  padding: 10px 6px;
+  border: none;
+  border-bottom: 1px solid #444;
+  font-size: 14px;
+  background: transparent;
+}
+
+.btn {
+  display: flex;
+  width: 100%;
+  padding: 16px 20px; 
+  background: #00c48c;
+  color: #fff;
+  font-size: 15px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  min-height: 48px;
+}
+
+.btn:hover {
+  background: #009f70;
+}
+
+.terms {
+  font-size: 12px;
+  margin-top: 30px;
+  color: gray;
+}
+
+.login {
+  color: #00c48c;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column; 
+    width: 100%; 
+    max-width: 100% ;
+    height: auto;
+    border-radius: 0; 
+  }
+
+  .left,
+  .right {
+    width: 100%; 
+    min-width: 0; 
+    padding: 20px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .tagline {
+    font-size: 28px;
+  }
+
+  .btn {
+    padding: 12px 16px;
+    border-radius: 12px;
+  }
+}
